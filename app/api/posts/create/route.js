@@ -1,3 +1,4 @@
+import { prisma } from '@lib/prisma';
 import { Client } from 'pg'
 
 export async function POST(req) {

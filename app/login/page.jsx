@@ -24,9 +24,8 @@ export default function Login() {
     const data = await res.json();
 
     if (res.ok) {
-      // Store user data in localStorage for the dashboard
       localStorage.setItem('user', JSON.stringify(data.user));
-      router.push("/dashboard"); // redirect to dashboard if valid
+      router.push("/dashboard"); 
     } else {
       setError(data.error);
     }
@@ -44,6 +43,13 @@ export default function Login() {
         onChange={handleChange}
       />
       <button>Login</button>
+
+      <p
+        onClick={() => router.push("/forget-password")}
+        style={{ cursor: "pointer", color: "blue", marginTop: "10px" }}
+      >
+        Forgot Password?
+      </p>
     </form>
   );
 }

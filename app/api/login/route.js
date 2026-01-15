@@ -1,3 +1,4 @@
+import { prisma } from '@/lib/prisma'
 import { Client } from 'pg'
 import bcrypt from 'bcryptjs'
 
